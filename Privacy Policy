@@ -1,0 +1,57 @@
+Privacy Policy
+Effective Date: May 26, 2026
+MyPass Buddy ("we", "us", or "our") is a simple season pass and ticket management application developed by a solo independent developer based in Dallas, Texas, United States. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the MyPass Buddy Android app.
+We are committed to protecting your privacy. This app is designed with minimal data collection in mind.
+Information We Collect
+Automatically Collected (Device & Usage Data):
+
+Device information (model, OS version, unique device identifiers).
+App usage logs (crashes, feature interactions) for stability.
+IP address (via analytics if enabled).
+
+User-Provided Information:
+
+Pass/ticket details you manually enter (pass names, expiration dates, barcodes/QR codes, notes).
+Optional account info if you enable cloud sync (email, encrypted credentials).
+
+Permissions Requested:
+
+Camera / Storage: For scanning and saving pass barcodes/QR codes.
+Notifications: For expiration reminders.
+Internet: Only if you enable optional cloud backup or analytics.
+
+We do not collect precise location, contacts, microphone, or health/financial data unless explicitly granted and required for a feature.
+How We Use Your Information
+
+Provide core functionality: storing, organizing, and reminding about your passes.
+Improve app stability via anonymized crash reports.
+Send optional reminders.
+Comply with legal obligations.
+
+Sharing and Disclosure
+We do not sell your personal data.
+We may share data only in these cases:
+
+With service providers (e.g., Google Firebase Crashlytics or backup service) under strict contracts.
+For legal compliance, court orders, or to protect rights/safety.
+In the event of a business transfer (unlikely for solo dev).
+
+Third parties: List any analytics SDKs (e.g., Google Analytics) you actually integrate.
+Data Storage and Security
+
+Local data is stored only on your device.
+Optional cloud data is encrypted in transit and at rest.
+We use industry-standard security but cannot guarantee absolute protection.
+
+Data Retention: We retain data only as long as necessary for the app's purpose or as required by law. You can delete all data by clearing app storage.
+Your Rights
+
+Access, correct, or delete your data.
+Opt-out of optional features (cloud sync, analytics).
+Under CCPA (if applicable): Right to know, delete, and opt-out of sale (we do not sell).
+
+Contact us to exercise rights.
+Children's Privacy
+The app is not directed at children under 13. We do not knowingly collect data from children. If we discover such data, we will delete it.
+Changes to This Privacy Policy
+We may update this policy. Continued use after changes constitutes acceptance. We will notify via app or email for material changes.
